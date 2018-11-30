@@ -1,6 +1,6 @@
 - From AWS console, go to IAM > Policies.
 - Click 'Create policy'.
-- From "JSON" tab, paste following JSON text and replace `${YOUR_KEY_ID}` to the key ID that your created at [].
+- From "JSON" tab, paste following JSON text and replace `${YOUR_KEY_ID}` to the key ID that your created at [Create a dedicated encryption key in AWS KMS].
 ```json
 {
     "Version": "2012-10-17",
