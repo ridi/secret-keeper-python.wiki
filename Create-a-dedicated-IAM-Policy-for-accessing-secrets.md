@@ -21,7 +21,7 @@
 }
 ```
 - Click "Review policy" and make sure that your policy summary looks like:
-![Review Policy](https://github.com/ridi/secret-keeper-python/blob/master/images/CreatePolicy-01-review-policy.png)
+![Review Policy](https://github.com/ridi/secret-keeper-python/blob/dev/cli-support/images/CreatePolicy-01-review-policy.png)
 - Name your policy as `SecretKeeperAccessPolicy`. 
 - Click "Create policy".
 
