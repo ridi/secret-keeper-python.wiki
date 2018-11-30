@@ -1,0 +1,27 @@
+- From AWS console, go to IAM > Policies.
+- Click 'Create policy'.
+- From "JSON" tab, paste following JSON text and replace `${YOUR_KEY_ID}` to the key ID that your created at [].
+```json
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "VisualEditor0",
+            "Effect": "Allow",
+            "Action": [
+                "kms:Decrypt",
+                "ssm:GetParameter"
+            ],
+            "Resource": [
+                "arn:aws:ssm:*:*:parameter/*",
+                "arn:aws:kms:*:*:key/${YOUR_KEY_ID}"
+            ]
+        }
+    ]
+}
+```
+- Click "Review policy" and make sure that your policy summary looks like:
+![Review Policy](https://github.com/ridi/secret-keeper-python/blob/master/images/AddUser-04-review-policy.png)
+- Name your policy as `SecretKeeperAccessPolicy` and write descriptions. 
+- Click "Create policy".
+
