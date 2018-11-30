@@ -7,3 +7,4 @@
 ![Review Key](https://github.com/ridi/secret-keeper-python/blob/master/images/CreateKey-02-review.png)
 - Confirm that a encryption key is created in your region.
 ![Success](https://github.com/ridi/secret-keeper-python/blob/master/images/CreateKey-03-success.png)
+- **Copy the key ID**, since you will be using it in the next step.
